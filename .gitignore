@@ -1,0 +1,7 @@
+plugins
+plugins/*
+uploads
+index.php
+themes/*
+!themes/cakezone
+upgrade
