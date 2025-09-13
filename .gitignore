@@ -1,7 +1,9 @@
 plugins
 plugins/*
 uploads
-index.php
+/index.php
 themes/*
 !themes/cakezone
 upgrade
+config.bat
+node_modules
