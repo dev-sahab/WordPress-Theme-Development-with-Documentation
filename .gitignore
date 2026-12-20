@@ -5,5 +5,4 @@ uploads
 themes/*
 !themes/cakezone
 upgrade
-config.bat
 node_modules
